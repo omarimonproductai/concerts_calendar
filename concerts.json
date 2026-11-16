@@ -49,18 +49,6 @@
       "notes": ""
     },
     {
-      "id": "buhos-2026-11-14-barcelona",
-      "artist": "Buhos",
-      "title": "Buhos – Palau de la Música (20è aniversari)",
-      "date": "2026-11-14",
-      "venue": "Palau de la Música Catalana",
-      "city": "Barcelona",
-      "country": "Espanya",
-      "country_code": "ES",
-      "url": "https://www.palaumusica.cat/en/buhos_1533015",
-      "notes": "Gira 20è aniversari"
-    },
-    {
       "id": "madness-2027-02-27-perth",
       "artist": "Madness",
       "title": "Madness",
@@ -229,7 +217,7 @@
       "notes": ""
     }
   ],
-  "last_updated": "2026-11-09T18:00:12+0100",
+  "last_updated": "2026-11-16T17:37:47+0100",
   "sources": [
     "https://www.stereoboard.com/madness-tickets",
     "https://www.vivoconcerti.com/roster/max-pezzali/max-forever-goes-to-europe",
