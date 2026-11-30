@@ -13,42 +13,6 @@
       "notes": ""
     },
     {
-      "id": "love-of-lesbian-2026-11-25-mexico-city",
-      "artist": "Love Of Lesbian",
-      "title": "Love of Lesbian @ Auditorio Nacional",
-      "date": "2026-11-25",
-      "venue": "Auditorio Nacional",
-      "city": "Mexico City",
-      "country": "Mèxic",
-      "country_code": "MX",
-      "url": "https://www.songkick.com/concerts/43118543-love-of-lesbian-at-auditorio-nacional?utm_medium=organic&utm_source=microformat",
-      "notes": ""
-    },
-    {
-      "id": "love-of-lesbian-2026-11-28-cholula",
-      "artist": "Love Of Lesbian",
-      "title": "Love of Lesbian @ Foro Cholula",
-      "date": "2026-11-28",
-      "venue": "Foro Cholula",
-      "city": "Cholula",
-      "country": "Mèxic",
-      "country_code": "MX",
-      "url": "https://www.songkick.com/festivals/1888074-tecate-comuna/id/43234735-tecate-comuna-2026?utm_medium=organic&utm_source=microformat",
-      "notes": ""
-    },
-    {
-      "id": "love-of-lesbian-2026-11-24-mexico-city",
-      "artist": "Love Of Lesbian",
-      "title": "Love of Lesbian @ Teatro Metropólitan",
-      "date": "2026-11-24",
-      "venue": "Teatro Metropólitan",
-      "city": "Mexico City",
-      "country": "Mèxic",
-      "country_code": "MX",
-      "url": "https://www.songkick.com/concerts/43373527-love-of-lesbian-at-teatro-metropolitan?utm_medium=organic&utm_source=microformat",
-      "notes": ""
-    },
-    {
       "id": "madness-2027-02-27-perth",
       "artist": "Madness",
       "title": "Madness",
@@ -203,21 +167,9 @@
       "country_code": "GB",
       "url": "https://www.stereoboard.com/madness-tickets/york",
       "notes": ""
-    },
-    {
-      "id": "love-of-lesbian-2026-11-28-amozoc",
-      "artist": "Love Of Lesbian",
-      "title": "Love of Lesbian @ Autódromo Miguel E. Abed",
-      "date": "2026-11-28",
-      "venue": "Autódromo Miguel E. Abed",
-      "city": "Amozoc",
-      "country": "Mèxic",
-      "country_code": "MX",
-      "url": "https://www.songkick.com/festivals/1888074-tecate-comuna/id/43234735-tecate-comuna-2026?utm_medium=organic&utm_source=microformat",
-      "notes": ""
     }
   ],
-  "last_updated": "2026-11-23T19:53:22+0100",
+  "last_updated": "2026-11-30T20:51:05+0100",
   "sources": [
     "https://www.stereoboard.com/madness-tickets",
     "https://www.vivoconcerti.com/roster/max-pezzali/max-forever-goes-to-europe",
