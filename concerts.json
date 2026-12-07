@@ -1,18 +1,6 @@
 {
   "concerts": [
     {
-      "id": "zeroassoluto-002",
-      "artist": "Zero Assoluto",
-      "title": "Zero Assoluto – Roma 2026",
-      "date": "2026-12-04",
-      "venue": "Palazzo dello Sport",
-      "city": "Roma",
-      "country": "Itàlia",
-      "country_code": "IT",
-      "url": "https://canaledieci.it/2025/03/04/concerti-zero-assoluto-2026-date-biglietti-prezzi-e-scaletta-degli-show-nei-palazzetti/",
-      "notes": ""
-    },
-    {
       "id": "madness-2027-02-27-perth",
       "artist": "Madness",
       "title": "Madness",
@@ -169,7 +157,7 @@
       "notes": ""
     }
   ],
-  "last_updated": "2026-11-30T20:51:05+0100",
+  "last_updated": "2026-12-07T21:22:44+0100",
   "sources": [
     "https://www.stereoboard.com/madness-tickets",
     "https://www.vivoconcerti.com/roster/max-pezzali/max-forever-goes-to-europe",
