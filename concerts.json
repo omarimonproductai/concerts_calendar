@@ -155,9 +155,21 @@
       "country_code": "GB",
       "url": "https://www.stereoboard.com/madness-tickets/york",
       "notes": ""
+    },
+    {
+      "id": "love-of-lesbian-2026-12-29-barcelona",
+      "artist": "Love Of Lesbian",
+      "title": "Love of Lesbian @ Sala Apolo",
+      "date": "2026-12-29",
+      "venue": "Sala Apolo",
+      "city": "Barcelona",
+      "country": "Espanya",
+      "country_code": "ES",
+      "url": "https://www.songkick.com/concerts/43563674-love-of-lesbian-at-sala-apolo?utm_medium=organic&utm_source=microformat",
+      "notes": ""
     }
   ],
-  "last_updated": "2026-12-07T21:22:44+0100",
+  "last_updated": "2026-12-15T04:00:41+0100",
   "sources": [
     "https://www.stereoboard.com/madness-tickets",
     "https://www.vivoconcerti.com/roster/max-pezzali/max-forever-goes-to-europe",
